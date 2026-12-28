@@ -55,7 +55,11 @@ return {
         notifier = { enabled = false, timeout = 3000 }, -- fidget
         picker = { enabled = true },
         bigfile = { enabled = true }, -- disable features for large files
-        lazygit = { enabled = true },
+        lazygit = {
+          enabled = true,
+          -- lib/lazygit.lua new tab :q bs fix
+          config = { os = require("newydd.lib.lazygit").os },
+        },
 
         indent = { enabled = false }, -- blankline handles this
         scope = { enabled = false },
